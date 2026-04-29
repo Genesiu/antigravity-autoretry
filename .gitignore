@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Logs & local artifacts
+logs/
+*.log
+*.zip
+*.png
+!docs/*.png
+
+# IDE
+.idea/
+.vscode/
